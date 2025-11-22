@@ -1,0 +1,33 @@
+*{
+    margin:0;
+}
+a{
+    margin-right: 10px;
+}
+.link{
+    background-color: rgb(70, 66, 66);
+    
+    height:50px;
+    margin-left: 400px;
+    margin-right: 400px;
+    color:white; 
+    margin-top: 20px;
+    padding: 20px;
+}
+.two{
+    background-color: rgb(231, 226, 226);
+    margin-left:400px ;
+    margin-right:400px ;
+    height:100px;
+}
+.main-title{
+ font-weight:900;
+ font-size: 35px;
+
+}
+.sub-title{
+
+    margin-left: 20px;
+    margin-top: 20px;
+    color:rgb(116, 113, 113);
+}
